@@ -1,0 +1,107 @@
+# =========================
+# Python caches & builds
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+# Build artifacts
+build/
+dist/
+site/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+pythonenv*
+
+# =========================
+# Environment files
+# Keep .env.example committed
+# =========================
+.env
+.env.local
+.env.*
+!.env.example
+
+# =========================
+# IDE / editor
+# =========================
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+
+# =========================
+# Logs & runtime files
+# =========================
+*.log
+logs/
+*.pid
+*.out
+*.err
+
+# Temporary data / exported artifacts
+*.tmp
+*.temp
+tmp/
+temp/
+output/
+outputs/
+artifacts/
+exports/
+*.csv
+*.json
+*.ndjson
+*.sqlite3
+*.db
+
+# Temporary media / user uploaded files
+uploads/
+media/
+*.mp4
+*.mov
+*.avi
+*.gif
+*.webm
+
+# =========================
+# Jupyter / notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Project docs to keep
+# =========================
+!README.md
+!LICENSE
+!CONTRIBUTING.md
+!DESIGN.md
+!docs/**/*.md

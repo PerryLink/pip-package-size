@@ -2,7 +2,7 @@
 
 Find out why your Python environment is several GB in size — fast package size analysis for `site-packages`.
 
-![Python](https://img.shields.io/badge/python-3.8%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-Apache%202.0-green)
 [![Build](https://github.com/PerryLink/pip-package-size/actions/workflows/test.yml/badge.svg)](https://github.com/PerryLink/pip-package-size/actions/workflows/test.yml)
 [![Star History Chart](https://api.star-history.com/svg?repos=PerryLink/pip-package-size&type=Date)](https://star-history.com/#PerryLink/pip-package-size&Date)
@@ -23,7 +23,7 @@ Find out why your Python environment is several GB in size — fast package size
 ## Quick Start
 
 ```bash
-pip install pip-package-size
+pip install git+https://github.com/PerryLink/pip-package-size.git
 pip-package-size
 ```
 
@@ -70,7 +70,7 @@ Apache License 2.0
 
 快速找出为什么你的 Python 环境会膨胀到几个 GB —— 一个专注于 `site-packages` 体积分析的 CLI 工具。
 
-![Python](https://img.shields.io/badge/python-3.8%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-Apache%202.0-green)
 [![Build](https://github.com/PerryLink/pip-package-size/actions/workflows/test.yml/badge.svg)](https://github.com/PerryLink/pip-package-size/actions/workflows/test.yml)
 [![Star History Chart](https://api.star-history.com/svg?repos=PerryLink/pip-package-size&type=Date)](https://star-history.com/#PerryLink/pip-package-size&Date)
@@ -91,7 +91,7 @@ Apache License 2.0
 ## 极速开始
 
 ```bash
-pip install pip-package-size
+pip install git+https://github.com/PerryLink/pip-package-size.git
 pip-package-size
 ```
 
